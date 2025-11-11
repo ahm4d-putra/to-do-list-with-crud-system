@@ -13,7 +13,6 @@
             </div>
         @endauth
     </div>
-    <!-- Hubungkan ke CSS kustom kita -->
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
 <body>
@@ -22,14 +21,12 @@
             <h1>TO DO LIST</h1>
         </header>
 
-        <!-- Pesan Sukses -->
         @if(session('success'))
             <div class="alert alert-success">
                 {{ session('success') }}
             </div>
         @endif
 
-        <!-- Konten Utama -->
         <main>
             @yield('content')
         </main>
@@ -39,7 +36,6 @@
         const alert = document.querySelector('.alert');
 
         if (alert) {
-            // Tunggu 5 detik (5000 milidetik)
             setTimeout(() => {
                 // Tambahkan class untuk memicu animasi fade-out
                 alert.style.transition = 'opacity 0.5s ease-out';
